@@ -3,14 +3,15 @@ using System;
 class Program
 {
     // Верните сумму квадратов 1² + 2² + ... + n²
- // Верните сумму квадратов 1² + 2² + ... + n²
     static int SumOfSquares(int n)
     {
         int sum = 0;
+
         for (int i = 1; i <= n; i++)
         {
             sum += i * i;
         }
+
         return sum;
     }
 
@@ -31,4 +32,4 @@ class Program
         string status = result == expected ? "OK" : "ОШИБКА";
         Console.WriteLine($"n = {n}: получено {result}, ожидалось {expected} - {status}");
     }
-}
+}   
